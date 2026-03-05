@@ -1,0 +1,11 @@
+{
+    "python.defaultInterpreterPath": "D:\\conda\\python.exe",
+    "python.analysis.extraPaths": [
+        "D:\\conda\\Lib\\site-packages"
+    ],
+    "python.autoComplete.extraPaths": [
+        "D:\\conda\\Lib\\site-packages"
+    ],
+    "python.analysis.typeCheckingMode": "basic",
+    "python.languageServer": "Pylance"
+}

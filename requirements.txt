@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+sqlmodel
+PySide6
+boto3
+numpy
+Pillow
+pydicom
+nibabel

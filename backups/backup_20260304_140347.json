@@ -1,0 +1,51 @@
+{
+  "export_time": "2026-03-04T14:03:47.657758",
+  "version": "1.0",
+  "total_patients": 2,
+  "patients": [
+    {
+      "uid": "f89d3ddf-8cc8-4def-9385-47913f6d7b59",
+      "name": "卢本伟",
+      "gender": null,
+      "dob": null,
+      "id_number": null,
+      "phone": null,
+      "emergency_contact": null,
+      "blood_type": null,
+      "height_cm": null,
+      "weight_kg": null,
+      "allergies": null,
+      "medical_history": null,
+      "chief_complaint": null,
+      "history_of_present_illness": null,
+      "blood_pressure": null,
+      "heart_rate": null,
+      "diagnosis": null,
+      "treatment_plan": null,
+      "created_at": "2026-02-23T04:33:32.623806",
+      "images": []
+    },
+    {
+      "uid": "2fcca30a-8e01-4310-9bf7-3c51d16e7b93",
+      "name": "123",
+      "gender": null,
+      "dob": null,
+      "id_number": null,
+      "phone": null,
+      "emergency_contact": null,
+      "blood_type": null,
+      "height_cm": null,
+      "weight_kg": null,
+      "allergies": null,
+      "medical_history": null,
+      "chief_complaint": null,
+      "history_of_present_illness": null,
+      "blood_pressure": null,
+      "heart_rate": null,
+      "diagnosis": null,
+      "treatment_plan": null,
+      "created_at": "2026-03-04T05:53:21.293099",
+      "images": []
+    }
+  ]
+}
